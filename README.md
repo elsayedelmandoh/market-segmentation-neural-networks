@@ -54,3 +54,5 @@ Contributions are welcome! If you have suggestions, improvements, or additional 
 ## Author
 
 Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+
+![The notebook's country distribution](images/fig-0338-market-segmentation-countries.png)
