@@ -47,6 +47,10 @@ The model is trained on the preprocessed data and evaluated using appropriate me
 1. Clone this repository to your local machine.
 2. Open and run the Jupyter Notebook to show the analysis.
 
+## Kaggle Notebook
+
+Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/market-segmentation-dense-nn - the four-layer dense network trained on the UCI Online Retail transactions, run end to end on Kaggle.
+
 ## Contributing
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
