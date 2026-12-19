@@ -1,4 +1,4 @@
-# Market Segmentation with Neural Networks
+# Market Segmentation with a Dense Neural Network
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -49,7 +49,7 @@ The model is trained on the preprocessed data and evaluated using appropriate me
 
 ## Kaggle Notebook
 
-Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/market-segmentation-dense-nn - the four-layer dense network trained on the UCI Online Retail transactions, run end to end on Kaggle.
+Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/market-segmentation-with-a-dense-neural-network - the four-layer dense network trained on the UCI Online Retail transactions, run end to end on Kaggle.
 
 ## Contributing
 
