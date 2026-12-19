@@ -10,8 +10,9 @@
 7. [Building the Neural Network Model](#building-the-neural-network-model)
 8. [Model Training and Evaluation](#model-training-and-evaluation)
 9. [Installation](#installation)
-10. [Contributing](#contributing)
-11. [Author](#author)
+10. [Kaggle Notebook](#kaggle-notebook)
+11. [Contributing](#contributing)
+12. [Author](#author)
   
 ## Introduction
 Developed a neural network with 4 Dense layers for market segmentation using customer data. The model achieved a mean absolute error of 2.8181 on training data and 2.6434 on testing data. This model helps businesses tailor marketing strategies to specific customer segments.
